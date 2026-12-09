@@ -1,0 +1,77 @@
+/* Timeline Styles */
+.timeline-container {
+    position: relative;
+    padding: 20px 0;
+    margin: 20px 0;
+}
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #e9ecef;
+    z-index: 1;
+}
+
+.timeline-step {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 20%;
+}
+
+.timeline-icon {
+    width: 35px;
+    height: 35px;
+    background: #e9ecef;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6c757d;
+    font-size: 0.9rem;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px #e9ecef;
+}
+
+.timeline-step.active .timeline-icon {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 0 0 2px var(--primary);
+}
+
+.timeline-step.completed .timeline-icon {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 0 0 2px var(--primary);
+}
+
+.timeline-label {
+    font-size: 0.8rem;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.timeline-step.active .timeline-label {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Tracking Search */
+.tracking-search {
+    max-width: 500px;
+    margin: 0 auto 30px;
+    display: flex;
+    gap: 10px;
+}
